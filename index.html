@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex Project</title>
+    <style>
+        html, body{
+            height: 100%;
+        }
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        p{
+            float: right;
+        }
+        nav{
+            display: flex;
+            justify-content: space-between;
+            background-color: black;
+            color: white;
+            padding: 20px;
+            cursor: pointer;
+        }
+        footer{
+            text-align: center;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+            background-color: black;
+            color: white;
+            padding: 20px;
+        }
+        main{
+            display: flex;
+            flex-direction: column;
+        }
+        .flex{
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            padding: 10px;
+        }
+        .box{
+            flex: 1 0 300px;
+            height: 320px;
+            width: 200px;
+            background-color: aqua;
+            padding: 10px;
+            float: right;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <h1>Dosyalar</h1>
+        <h1>Menu</h1>
+    </nav>
+
+    <main>
+        <div class="flex">
+            <div class="box">
+                <h1>Jeffrey Epstein </h1>
+                <img src="image/JeffreyEpstein.png" width="150px" >
+                <p>Ceffri Epşteyn (Jeffrey Epstein) amerikalı milyarder və maliyyəçi idi. O, 2019-cu ildə azyaşlıların cinsi istismarı və insan alveri ittihamı ilə həbs edildikdən sonra bütün dünyada böyük səs-küy doğuran qalmaqalın mərkəzinə çevrilmişdir.</p>
+                
+            </div>
+            <div class="box">
+                <h1>Donald John Trump</h1>
+                <img src="image/dt.png" width="150px">
+                <p> ABŞ prezidenti. Sənədlərdə onun Epşteynlə tanış olduğu qeyd olunsa da, hər hansı bir qanunsuzluqda ittiham olunmur..</p>
+                
+            </div>
+            <div class="box">
+                <h1>Maykl Cekson</h1>
+                <img src="image/MayklCekson.png" width="150px">
+                <p> Sənədlərdə onun Epşteynin evində qonaq olduğu, lakin hər hansı masaj və ya qanunsuz hərəkətdə iştirak etmədiyi qeyd olunur.</p>
+            </div>
+            <div class="box">
+                <h1>Bill Qeyts</h1>
+                <img src="image/bq.png" width="150px">
+                <p>Microsoft-un həmtəsisçisi. Sənədlərdə onun Epşteynlə bir neçə dəfə görüşdüyü qeyd olunur.</p>
+            </div>
+            <div class="box">
+                <h1>Stiven Houkinq </h1>
+                <img src="image/sh.png" width="150px">
+                <p> Məşhur fizik. Onun Epşteynin adasında bir tədbirdə iştirak etdiyini göstərən sənədlər və fotolar yayılmışdır.</p>
+            </div>
+        </div>
+        <div class="flex">
+            <div class="box">
+                <h1>Elon Mask</h1>
+                <img src="image/ElonMask.png" width="150px">
+                <p>Epşteynin onu adasına dəvət etdiyini, lakin bu dəvəti rədd etdiyini bildirmişdir.</p>
+            </div>
+            <div class="box">
+                <h1>Leonardo DiKaprio</h1>
+                <img src="image/cr.png" width="150px">
+                <p>Adları bəzi ifadələrdə çəkilsə də, hər iki məşhur Epşteynlə hər hansı əlaqələrinin olduğunu təkzib ediblər.</p>
+            </div>
+            <div class="box">
+                <h1>Şahzadə Endryu</h1>
+                <img src="image/she.png" width="150px">
+                <p> Britaniya kral ailəsinin üzvü. O, sənədlərdə cinsi istismar iddiaları ilə ən çox hədəf alınan şəxslərdən biridir.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        Design by Adila & Niko &copy; 2026
+    </footer>
+</body>
+</html>
